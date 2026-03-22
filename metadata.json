@@ -1,0 +1,5 @@
+{
+  "name": "Controle Financeiro",
+  "description": "Um aplicativo de controle financeiro pessoal com entradas, saídas, saldo e gráficos mensais.",
+  "requestFramePermissions": []
+}
